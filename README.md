@@ -1,16 +1,20 @@
-## Hi there 👋
+## Bem-vindo 👋 Eu sou Emanuel
 
-<!--
-**EmanuelFellix/EmanuelFellix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Bem-vindo ao meu perfil GitHub! Aqui você encontrará projetos que refletem meu aprendizado , habilidades e paixões na área de tecnologia  e estou sempre em busca de novos desafios e oportunidades para crescer.
 
-Here are some ideas to get you started:
+# Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Estudante de Informática no Instituto Federal Catarinense – Campus Fraiburgo.
+
+- 💻 Atualmente estou aperfeiçoando meus conhecimentos em HTML, CSS e JavaScript.
+
+- 📚 Estou sempre buscando aprender coisas novas e expandir meus conhecimentos.
+
+- 🤖 Adoro robótica, programação e tudo relacionado à tecnologia!
+
+- ⚙️ Tenho interesse em automação, eletrônica e desenvolvimento de projetos.
+
+- 🧠 Explorando novas tecnologias e desafios na área da computação.
+
+- 🚀 Meu objetivo é transformar ideias em projetos e continuar evoluindo!
+
